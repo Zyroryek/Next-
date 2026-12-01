@@ -1,0 +1,8 @@
+{
+  "name": "NEXT",
+  "description": "Your personal life operating system. Know what to do next with AI-powered life plans, daily focus, and live progress tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

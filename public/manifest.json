@@ -1,0 +1,18 @@
+{
+  "name": "NEXT — Personal Life Operating System",
+  "short_name": "NEXT",
+  "description": "Know what to do next. AI-powered personal life management, structured life plans, daily focus, and live progress tracking.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#05060B",
+  "theme_color": "#05060B",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/assets/aistudio/Ne_20261202_001120_0001_b8c3eb01.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

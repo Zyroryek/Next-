@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="theme-color" content="#F3F3F7" />
+    <title>NEXT — Know what to do next</title>
+    <meta
+      name="description"
+      content="Your personal life operating system. Know what to do next with AI-powered life plans, daily focus, and live progress tracking."
+    />
+    <meta property="og:title" content="NEXT — Know what to do next" />
+    <meta
+      property="og:description"
+      content="Your personal life operating system. Know what to do next with AI-powered life plans, daily focus, and live progress tracking."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="/assets/aistudio/Ne_20261202_001120_0000_fc52a700.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="/assets/aistudio/Ne_20261202_001120_0000_fc52a700.png" />
+    <link rel="manifest" href="/manifest.json" />
+    <link rel="icon" type="image/png" href="/assets/aistudio/Ne_20261202_001120_0001_b8c3eb01.png" />
+    <link rel="apple-touch-icon" href="/assets/aistudio/Ne_20261202_001120_0001_b8c3eb01.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('next_os_theme_v1');
+          if (saved === 'dark') {
+            document.documentElement.classList.add('dark');
+          } else if (saved === 'light') {
+            document.documentElement.classList.remove('dark');
+          } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-[#F6F5F1] text-[#14131A] dark:bg-[#09090D] dark:text-[#F4F3F8] antialiased selection:bg-[#6D5BD0]/20 selection:text-[#5240B8] dark:selection:bg-[#9D8CFF]/30 dark:selection:text-white">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
